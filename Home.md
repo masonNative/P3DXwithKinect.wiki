@@ -7,6 +7,7 @@ launch gazebo with:
 `roslaunch gazebo.launch` 
 
 launch rviz with:
+
 `roslaunch rviz.launch`
 
 gazebo.launch exist in the following directory /PioneerModel/p3dx_gazebo/launch/gazebo.launch
