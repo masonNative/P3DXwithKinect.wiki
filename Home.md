@@ -1,6 +1,10 @@
 Welcome to the P3DXwithKinect wiki!
 
-After b
+After building model. Always run 
+`cd ~/catkin_ws/`
+
+`source .devel/setup.bash`
+
 To modify the model go to  PioneerModel/p3dx_description/urdf and modify pioneer3dx.xacro to add physical components to the model.  modify pioneer3dx.gazebo to add plugins and functionalities to the model.
 
 launch gazebo with:
