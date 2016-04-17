@@ -1,6 +1,7 @@
 Welcome to the P3DXwithKinect wiki!
 
 After building model. Always run 
+
 `cd ~/catkin_ws/`
 
 `source .devel/setup.bash`
